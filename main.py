@@ -1,4 +1,8 @@
-"""The keys explain themselves, in one sentence."""
+"""The keys explain themselves, in one sentence.
+
+Entry for the make.fun one-sentence excuse bounty: the keys, locked
+inside on purpose, finally say why.
+"""
 
 import os
 
